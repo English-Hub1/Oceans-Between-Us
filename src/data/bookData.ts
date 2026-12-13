@@ -17,6 +17,15 @@ import ch16 from '../content/chapters/16.md?raw';
 import ch17 from '../content/chapters/17.md?raw';
 import ch18 from '../content/chapters/18.md?raw';
 import ch19 from '../content/chapters/19.md?raw';
+import ch20 from '../content/chapters/20.md?raw';
+import ch21 from '../content/chapters/21.md?raw';
+import ch22 from '../content/chapters/22.md?raw';
+import ch23 from '../content/chapters/23.md?raw';
+import ch24 from '../content/chapters/24.md?raw';
+import ch25 from '../content/chapters/25.md?raw';
+import ch26 from '../content/chapters/26.md?raw';
+import ch27 from '../content/chapters/27.md?raw';
+import ch28 from '../content/chapters/28.md?raw';
 
 export interface ChapterItem {
   number: number;
@@ -77,20 +86,29 @@ export const CHAPTERS: ChapterItem[] = [
   parseChapter(3, 1, ch03),
   parseChapter(4, 1, ch04),
   parseChapter(5, 1, ch05),
-  parseChapter(6, 2, ch06),
+  parseChapter(6, 1, ch06),
   parseChapter(7, 2, ch07),
   parseChapter(8, 2, ch08),
   parseChapter(9, 2, ch09),
   parseChapter(10, 2, ch10),
-  parseChapter(11, 3, ch11),
-  parseChapter(12, 3, ch12),
+  parseChapter(11, 2, ch11),
+  parseChapter(12, 2, ch12),
   parseChapter(13, 3, ch13),
   parseChapter(14, 3, ch14),
-  parseChapter(15, 4, ch15),
-  parseChapter(16, 4, ch16),
-  parseChapter(17, 4, ch17),
-  parseChapter(18, 4, ch18),
-  parseChapter(19, 4, ch19),
+  parseChapter(15, 3, ch15),
+  parseChapter(16, 3, ch16),
+  parseChapter(17, 3, ch17),
+  parseChapter(18, 3, ch18),
+  parseChapter(19, 3, ch19),
+  parseChapter(20, 4, ch20),
+  parseChapter(21, 4, ch21),
+  parseChapter(22, 4, ch22),
+  parseChapter(23, 4, ch23),
+  parseChapter(24, 4, ch24),
+  parseChapter(25, 4, ch25),
+  parseChapter(26, 4, ch26),
+  parseChapter(27, 4, ch27),
+  parseChapter(28, 4, ch28),
 ];
 
 const PART_DEFINITIONS = [
@@ -110,13 +128,13 @@ const PART_DEFINITIONS = [
     number: 3,
     roman: 'III',
     title: 'The Ordinary Missing',
-    epigraph: 'A red heart left on screen, a cold room in São Paulo, and a voice note held in the dark.',
+    epigraph: 'A red heart left on screen, a cold studio room in São Paulo, and a voice note held in the dark.',
   },
   {
     number: 4,
     roman: 'IV',
     title: 'Crossing the Water',
-    epigraph: 'Twenty-eight hours with the layover, poetry on a wooden shelf, and one name spoken at a time.',
+    epigraph: 'Five silver prints mailed across an ocean, a twenty-eight-hour flight, and rain falling over the same roof.',
   },
 ];
 
@@ -129,7 +147,7 @@ export const PARTS: BookPart[] = PART_DEFINITIONS.map((def) => {
   };
 });
 
-export const AUTHORS_NOTE = `Somewhere across the water, two cities keep carrying the same ordinary light—one voice note, one sketch in the margin, and one name spoken at a time.
+export const AUTHORS_NOTE = `Twelve hours still divide Osaka and São Paulo on every clock in the world, yet two ordinary kitchens now know how to hold the same morning rain—one print, one sketchbook page, and one steady crossing at a time.
 
 Thank you for reading Oceans Between Us by Walusimbi Leon.`;
 

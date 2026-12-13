@@ -1,6 +1,6 @@
 {
   "name": "Oceans Between Us",
-  "description": "Complete 19-chapter edition (4 parts) of Oceans Between Us by Walusimbi Leon (31,088 words), featuring an archival editorial reader, audiobook pipeline, and full manuscript export.",
+  "description": "Complete 28-chapter edition (4 parts) of Oceans Between Us by Walusimbi Leon (51,778 words), featuring an archival editorial reader, audiobook pipeline, and full manuscript export.",
   "requestFramePermissions": [],
   "majorCapabilities": [
     "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"

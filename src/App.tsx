@@ -244,13 +244,13 @@ export default function App() {
               <span aria-hidden="true">·</span>
               <span className="font-data">{TOTAL_WORDS.toLocaleString()} Words</span>
               <span aria-hidden="true">·</span>
-              <span>4 Parts, 19 Chapters</span>
+              <span>4 Parts, 28 Chapters</span>
             </div>
             <h1 className="font-display text-3xl sm:text-4xl lg:text-[42px] font-semibold tracking-tight text-[#1C1917] dark:text-[#F5F2EB] mt-2 leading-[1.15] [text-wrap:balance]">
               Oceans Between Us: Complete Manuscript
             </h1>
             <p className="font-prose text-base text-stone-600 dark:text-stone-300 mt-3 leading-relaxed">
-              Between Osaka and São Paulo—nineteen chapters following Kai Sato and Leo Costa
+              Between Osaka and São Paulo—twenty-eight chapters following Kai Sato and Leo Costa
               across{' '}
               <span className="font-data text-sm font-medium text-[#1E3A8A] dark:text-sky-300">
                 {TOTAL_WORDS.toLocaleString()}
@@ -323,7 +323,7 @@ export default function App() {
                   Table of Contents
                 </span>
                 <span className="font-data text-xs text-stone-500 dark:text-stone-400">
-                  19 Ch.
+                  28 Ch.
                 </span>
               </div>
 
@@ -395,7 +395,7 @@ export default function App() {
 
                 <ChapterProse body={activeChapter.body} fontSizeClass={FONT_CLASS_MAP[fontScale]} />
 
-                {activeChapter.number === 19 && (
+                {activeChapter.number === 28 && (
                   <aside className="mt-14 pt-8 border-t border-[#E5DFD5] dark:border-[#2C2925]">
                     <div className="font-sans text-xs uppercase tracking-[0.16em] text-[#1E3A8A] dark:text-sky-300 font-semibold mb-3">
                       Author's Note
@@ -523,7 +523,7 @@ export default function App() {
                 Word Count Breakdown
               </h2>
               <p className="font-prose text-base text-stone-600 dark:text-stone-300 mt-2">
-                Full manuscript word count across all four audiobook parts and nineteen chapters ({TOTAL_WORDS.toLocaleString()} words total).
+                Full manuscript word count across all four audiobook parts and twenty-eight chapters ({TOTAL_WORDS.toLocaleString()} words total).
               </p>
             </div>
 
@@ -587,7 +587,7 @@ export default function App() {
                 Search Manuscript
               </h2>
               <p className="font-prose text-base text-stone-600 dark:text-stone-300 mt-2">
-                Search across all 19 chapters and {TOTAL_WORDS.toLocaleString()} words for characters,
+                Search across all 28 chapters and {TOTAL_WORDS.toLocaleString()} words for characters,
                 places, or specific passages.
               </p>
               <div className="mt-5 relative">
